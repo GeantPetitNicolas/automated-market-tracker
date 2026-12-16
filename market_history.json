@@ -131,3 +131,4 @@
 {"timestamp": "2026-12-14 03:35:10", "fiat_rates": {"USD_ARS": 1629.14}, "crypto_rates_usd": {"bitcoin": 47335, "ethereum": 1470.41}, "crypto_rates_ars": {"bitcoin": 77115308.77, "ethereum": 2395502.72}}
 {"timestamp": "2026-12-15 09:52:57", "fiat_rates": {"USD_ARS": 1629.41}, "crypto_rates_usd": {"bitcoin": 44798, "ethereum": 1371.32}, "crypto_rates_ars": {"bitcoin": 72994228.54, "ethereum": 2234440.05}}
 {"timestamp": "2026-12-16 05:46:32", "fiat_rates": {"USD_ARS": 1627.98}, "crypto_rates_usd": {"bitcoin": 44901, "ethereum": 1408.77}, "crypto_rates_ars": {"bitcoin": 73097741.4, "ethereum": 2293443.47}}
+{"timestamp": "2026-12-16 20:55:39", "fiat_rates": {"USD_ARS": 1627.98}, "crypto_rates_usd": {"bitcoin": 43804, "ethereum": 1353.31}, "crypto_rates_ars": {"bitcoin": 71311851.94, "ethereum": 2203155.93}}
